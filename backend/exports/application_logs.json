@@ -1,0 +1,2348 @@
+[
+    {
+        "event_id": 1001,
+        "source": "Windows Error Reporting",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Fault bucket 1601307188396236308, type 5\r\nEvent Name: StoreAgentInstallFailure1\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\r\nP2: 80073d02\r\nP3: 26200\r\nP4: 8037\r\nP5: Windows.Desktop\r\nP6: 0\r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\Windows\\Temp\\FailureReportMetadata_18193.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\nReport Status: 268435456\r\nHashed bucket: 82026e341e05bb0a2638fc675ca31e14\r\nCab Guid: 0",
+        "time_created": "2026-04-02T12:44:45.4672696+05:30",
+        "raw_payload": "{\"Id\": 1001, \"ProviderName\": \"Windows Error Reporting\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Fault bucket 1601307188396236308, type 5\\r\\nEvent Name: StoreAgentInstallFailure1\\r\\nResponse: Not available\\r\\nCab Id: 0\\r\\n\\r\\nProblem signature:\\r\\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\\r\\nP2: 80073d02\\r\\nP3: 26200\\r\\nP4: 8037\\r\\nP5: Windows.Desktop\\r\\nP6: 0\\r\\nP7: \\r\\nP8: \\r\\nP9: \\r\\nP10: \\r\\n\\r\\nAttached files:\\r\\n\\\\\\\\?\\\\C:\\\\Windows\\\\Temp\\\\FailureReportMetadata_18193.txt\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportQueue\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportQueue\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\\r\\n\\r\\nThese files may be available here:\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportArchive\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\r\\n\\r\\nAnalysis symbol: \\r\\nRechecking for solution: 0\\r\\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\\r\\nReport Status: 268435456\\r\\nHashed bucket: 82026e341e05bb0a2638fc675ca31e14\\r\\nCab Guid: 0\", \"TimeCreated\": \"2026-04-02T12:44:45.4672696+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Windows Error Reporting",
+            "original_payload": {
+                "Id": 1001,
+                "ProviderName": "Windows Error Reporting",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Fault bucket 1601307188396236308, type 5\r\nEvent Name: StoreAgentInstallFailure1\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\r\nP2: 80073d02\r\nP3: 26200\r\nP4: 8037\r\nP5: Windows.Desktop\r\nP6: 0\r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\Windows\\Temp\\FailureReportMetadata_18193.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\nReport Status: 268435456\r\nHashed bucket: 82026e341e05bb0a2638fc675ca31e14\r\nCab Guid: 0",
+                "TimeCreated": "2026-04-02T12:44:45.4672696+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1001,
+        "source": "Windows Error Reporting",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Fault bucket , type 0\r\nEvent Name: StoreAgentInstallFailure1\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\r\nP2: 80073d02\r\nP3: 26200\r\nP4: 8037\r\nP5: Windows.Desktop\r\nP6: 0\r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\Windows\\Temp\\FailureReportMetadata_18193.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\nReport Status: 4\r\nHashed bucket: \r\nCab Guid: 0",
+        "time_created": "2026-04-02T12:44:41.7491883+05:30",
+        "raw_payload": "{\"Id\": 1001, \"ProviderName\": \"Windows Error Reporting\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Fault bucket , type 0\\r\\nEvent Name: StoreAgentInstallFailure1\\r\\nResponse: Not available\\r\\nCab Id: 0\\r\\n\\r\\nProblem signature:\\r\\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\\r\\nP2: 80073d02\\r\\nP3: 26200\\r\\nP4: 8037\\r\\nP5: Windows.Desktop\\r\\nP6: 0\\r\\nP7: \\r\\nP8: \\r\\nP9: \\r\\nP10: \\r\\n\\r\\nAttached files:\\r\\n\\\\\\\\?\\\\C:\\\\Windows\\\\Temp\\\\FailureReportMetadata_18193.txt\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportQueue\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportQueue\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\Temp\\\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\\r\\n\\r\\nThese files may be available here:\\r\\n\\\\\\\\?\\\\C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportQueue\\\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\r\\n\\r\\nAnalysis symbol: \\r\\nRechecking for solution: 0\\r\\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\\r\\nReport Status: 4\\r\\nHashed bucket: \\r\\nCab Guid: 0\", \"TimeCreated\": \"2026-04-02T12:44:41.7491883+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Windows Error Reporting",
+            "original_payload": {
+                "Id": 1001,
+                "ProviderName": "Windows Error Reporting",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Fault bucket , type 0\r\nEvent Name: StoreAgentInstallFailure1\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: Update;MoUpdateOrchestratorUserScan-MoUsoCoreWorker-SearchForAllUpdatesWithUpdateOptionsAsync\r\nP2: 80073d02\r\nP3: 26200\r\nP4: 8037\r\nP5: Windows.Desktop\r\nP6: 0\r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\Windows\\Temp\\FailureReportMetadata_18193.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.ca5ea971-744c-48b5-a14c-203ccfaaa44b.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_OneTrace_User_Logger_20260330_1_EC_0_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.87a5fcc4-355a-497f-bd9f-a16bbfdc0843.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\\WPR_initiated_DiagTrackMiniLogger_WPR System Collector_inject.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c73d04f1-cbe2-407f-9594-173660bb2b53.tmp.etl\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.f0e4336c-767c-4ad9-87e6-88e1796efe1c.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.e53dc370-00bf-467e-8d7c-3567d02d5069.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c3f8480a-5c30-4712-9984-d94d81ba3173.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportQueue\\NonCritical_Update;MoUpdateO_ced4b82d811e4d2b8f0579bcb1d41baee5e417_00000000_cab_d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: d6c7810b-cae1-402b-8d8b-123fc2b76c83\r\nReport Status: 4\r\nHashed bucket: \r\nCab Guid: 0",
+                "TimeCreated": "2026-04-02T12:44:41.7491883+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:14:29Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:44:29.7074264+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T07:14:29Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:44:29.7074264+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:14:29Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:44:29.7074264+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T12:43:59.4852433+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T12:43:59.4852433+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T12:43:59.4852433+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:09:00Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:39:00.7739008+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T07:09:00Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:39:00.7739008+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:09:00Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:39:00.7739008+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T12:38:30.4967881+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T12:38:30.4967881+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T12:38:30.4967881+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 8224,
+        "source": "VSS",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "The VSS service is shutting down due to idle timeout. ",
+        "time_created": "2026-04-02T12:31:53.7109813+05:30",
+        "raw_payload": "{\"Id\": 8224, \"ProviderName\": \"VSS\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"The VSS service is shutting down due to idle timeout. \", \"TimeCreated\": \"2026-04-02T12:31:53.7109813+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "VSS",
+            "original_payload": {
+                "Id": 8224,
+                "ProviderName": "VSS",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "The VSS service is shutting down due to idle timeout. ",
+                "TimeCreated": "2026-04-02T12:31:53.7109813+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:01:48Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:31:48.7669025+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T07:01:48Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:31:48.7669025+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T07:01:48Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:31:48.7669025+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T12:31:18.5241449+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T12:31:18.5241449+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T12:31:18.5241449+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:55:56Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:25:56.6549922+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T06:55:56Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:25:56.6549922+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:55:56Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:25:56.6549922+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T12:25:51.3549907+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T12:25:51.3549907+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T12:25:51.3549907+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T12:25:33.2887080+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T12:25:33.2887080+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T12:25:33.2887080+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T12:25:33.2883479+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T12:25:33.2883479+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T12:25:33.2883479+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T12:25:26.3847444+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T12:25:26.3847444+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T12:25:26.3847444+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:54:53Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:24:53.1208005+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T06:54:53Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:24:53.1208005+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:54:53Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:24:53.1208005+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T12:24:50.6846019+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T12:24:50.6846019+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T12:24:50.6846019+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:34:00Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T12:04:00.1742995+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T06:34:00Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T12:04:00.1742995+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:34:00Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T12:04:00.1742995+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T11:59:57.0104128+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T11:59:57.0104128+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T11:59:57.0104128+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:23:01Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T11:53:01.0782033+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T06:23:01Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T11:53:01.0782033+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:23:01Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T11:53:01.0782033+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T11:50:18.3376083+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T11:50:18.3376083+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T11:50:18.3376083+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:13:42Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T11:43:42.3856599+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T06:13:42Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T11:43:42.3856599+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T06:13:42Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T11:43:42.3856599+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 15,
+        "source": "SecurityCenter",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+        "time_created": "2026-04-02T11:43:25.7516610+05:30",
+        "raw_payload": "{\"Id\": 15, \"ProviderName\": \"SecurityCenter\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.\", \"TimeCreated\": \"2026-04-02T11:43:25.7516610+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "SecurityCenter",
+            "original_payload": {
+                "Id": 15,
+                "ProviderName": "SecurityCenter",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+                "TimeCreated": "2026-04-02T11:43:25.7516610+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T11:43:12.0220982+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T11:43:12.0220982+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T11:43:12.0220982+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T05:06:53Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T10:36:53.4206450+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T05:06:53Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T10:36:53.4206450+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T05:06:53Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T10:36:53.4206450+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T10:36:03.7815075+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T10:36:03.7815075+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T10:36:03.7815075+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T05:03:39Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T10:33:39.2447435+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T05:03:39Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T10:33:39.2447435+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T05:03:39Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T10:33:39.2447435+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T10:32:05.3482827+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T10:32:05.3482827+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T10:32:05.3482827+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:46:06Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T10:16:07.0236743+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T04:46:06Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T10:16:07.0236743+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:46:06Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T10:16:07.0236743+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T10:15:26.1966614+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T10:15:26.1966614+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T10:15:26.1966614+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T10:12:39.2645852+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T10:12:39.2645852+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T10:12:39.2645852+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:38:28Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T10:08:28.7858562+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T04:38:28Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T10:08:28.7858562+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:38:28Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T10:08:28.7858562+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T10:07:58.5539267+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T10:07:58.5539267+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T10:07:58.5539267+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:22:38Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T09:52:38.1871538+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T04:22:38Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T09:52:38.1871538+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:22:38Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T09:52:38.1871538+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1704,
+        "source": "SceCli",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Security policy in the Group policy objects has been applied successfully.",
+        "time_created": "2026-04-02T09:52:07.2605869+05:30",
+        "raw_payload": "{\"Id\": 1704, \"ProviderName\": \"SceCli\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Security policy in the Group policy objects has been applied successfully.\", \"TimeCreated\": \"2026-04-02T09:52:07.2605869+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "SceCli",
+            "original_payload": {
+                "Id": 1704,
+                "ProviderName": "SceCli",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Security policy in the Group policy objects has been applied successfully.",
+                "TimeCreated": "2026-04-02T09:52:07.2605869+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T09:51:57.3264596+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T09:51:57.3264596+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T09:51:57.3264596+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 0,
+        "source": "edgeupdate",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Service stopped.",
+        "time_created": "2026-04-02T09:49:37.2995517+05:30",
+        "raw_payload": "{\"Id\": 0, \"ProviderName\": \"edgeupdate\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Service stopped.\", \"TimeCreated\": \"2026-04-02T09:49:37.2995517+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "edgeupdate",
+            "original_payload": {
+                "Id": 0,
+                "ProviderName": "edgeupdate",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Service stopped.",
+                "TimeCreated": "2026-04-02T09:49:37.2995517+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-04-02T09:49:27.3141818+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-04-02T09:49:27.3141818+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-04-02T09:49:27.3141818+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:18:35Z. Reason: RulesEngine.",
+        "time_created": "2026-04-02T09:48:35.9237089+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-09T04:18:35Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-04-02T09:48:35.9237089+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-09T04:18:35Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-04-02T09:48:35.9237089+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-04-02T09:48:05.6434263+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-04-02T09:48:05.6434263+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-04-02T09:48:05.6434263+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Edge",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "[24484:17648:0402/094749.803:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+        "time_created": "2026-04-02T09:47:49.8043715+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Edge\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"[24484:17648:0402/094749.803:INFO:chrome\\\\browser\\\\extensions\\\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.\", \"TimeCreated\": \"2026-04-02T09:47:49.8043715+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Edge",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Edge",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "[24484:17648:0402/094749.803:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+                "TimeCreated": "2026-04-02T09:47:49.8043715+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T18:14:40.1497819+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T18:14:40.1497819+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T18:14:40.1497819+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T12:21:00Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:51:00.7165372+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T12:21:00Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:51:00.7165372+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T12:21:00Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:51:00.7165372+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:50:30.4221626+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:50:30.4221626+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:50:30.4221626+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T12:02:29Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:32:29.3538314+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T12:02:29Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:32:29.3538314+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T12:02:29Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:32:29.3538314+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:31:59.1266647+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:31:59.1266647+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:31:59.1266647+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:22:06.4665300+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:22:06.4665300+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:22:06.4665300+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:22:06.4665300+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:22:06.4665300+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:52:06Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:22:06.4665300+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:21:36.2312858+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:21:36.2312858+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:21:36.2312858+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:21:36.2312858+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:21:36.2312858+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:21:36.2312858+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:06:52.1465592+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:06:52.1465592+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:06:52.1465592+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T17:06:52.1465592+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T17:06:52.1465592+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:36:52Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T17:06:52.1465592+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:06:21.6691910+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:06:21.6691910+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:06:21.6691910+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T17:06:21.6691910+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T17:06:21.6691910+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T17:06:21.6691910+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:55:55.2616055+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:55:55.2616055+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:55:55.2616055+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:55:55.2616055+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:55:55.2616055+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:25:55Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:55:55.2616055+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T16:55:25.0366016+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T16:55:25.0366016+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T16:55:25.0366016+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T16:55:25.0366016+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T16:55:25.0366016+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T16:55:25.0366016+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "No Description",
+        "time_created": "2026-03-30T16:54:45.0778882+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T16:54:45.0778882+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T16:54:45.0778882+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T16:54:45.0778882+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T16:54:45.0778882+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T16:54:45.0778882+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:47:36.1343722+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:47:36.1343722+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:47:36.1343722+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:47:36.1343722+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:47:36.1343722+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:17:36Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:47:36.1343722+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T16:47:05.8756706+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T16:47:05.8756706+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T16:47:05.8756706+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T16:46:39.2150793+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T16:46:39.2150793+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T16:46:39.2150793+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T16:43:33.5285042+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T16:43:33.5285042+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T16:43:33.5285042+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:13:26Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:43:26.9647762+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T11:13:26Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:43:26.9647762+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T11:13:26Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:43:26.9647762+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T16:42:56.7038826+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T16:42:56.7038826+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T16:42:56.7038826+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T10:56:19Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T16:26:19.2535219+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T10:56:19Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T16:26:19.2535219+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T10:56:19Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T16:26:19.2535219+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T16:25:48.9924420+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T16:25:48.9924420+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T16:25:48.9924420+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:32:26Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T15:02:26.6861864+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T09:32:26Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T15:02:26.6861864+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:32:26Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T15:02:26.6861864+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T15:01:54.5200421+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T15:01:54.5200421+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T15:01:54.5200421+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:22:10Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T14:52:10.1458112+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T09:22:10Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T14:52:10.1458112+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:22:10Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T14:52:10.1458112+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T14:51:39.8249230+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T14:51:39.8249230+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T14:51:39.8249230+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T14:51:17.5107667+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T14:51:17.5107667+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T14:51:17.5107667+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:19:06Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T14:49:06.9110724+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T09:19:06Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T14:49:06.9110724+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:19:06Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T14:49:06.9110724+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T14:48:36.6468874+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T14:48:36.6468874+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T14:48:36.6468874+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:18:33Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T14:48:33.7299219+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T09:18:33Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T14:48:33.7299219+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T09:18:33Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T14:48:33.7299219+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T14:48:03.4204916+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T14:48:03.4204916+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T14:48:03.4204916+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Edge",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "[12296:12752:0330/144659.260:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+        "time_created": "2026-03-30T14:46:59.2624692+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Edge\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"[12296:12752:0330/144659.260:INFO:chrome\\\\browser\\\\extensions\\\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.\", \"TimeCreated\": \"2026-03-30T14:46:59.2624692+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Edge",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Edge",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "[12296:12752:0330/144659.260:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+                "TimeCreated": "2026-03-30T14:46:59.2624692+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T14:35:07.0371340+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T14:35:07.0371340+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T14:35:07.0371340+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Edge",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "[19940:22592:0330/142921.540:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+        "time_created": "2026-03-30T14:29:21.5498780+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Edge\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"[19940:22592:0330/142921.540:INFO:chrome\\\\browser\\\\extensions\\\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.\", \"TimeCreated\": \"2026-03-30T14:29:21.5498780+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Edge",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Edge",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "[19940:22592:0330/142921.540:INFO:chrome\\browser\\extensions\\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.",
+                "TimeCreated": "2026-03-30T14:29:21.5498780+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T08:45:47Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T14:15:47.4353471+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T08:45:47Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T14:15:47.4353471+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T08:45:47Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T14:15:47.4353471+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T14:15:17.1179365+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T14:15:17.1179365+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T14:15:17.1179365+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 256,
+        "source": "Chrome",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T14:12:43.6696187+05:30",
+        "raw_payload": "{\"Id\": 256, \"ProviderName\": \"Chrome\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T14:12:43.6696187+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Chrome",
+            "original_payload": {
+                "Id": 256,
+                "ProviderName": "Chrome",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T14:12:43.6696187+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T12:43:18.5487262+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T12:43:18.5487262+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T12:43:18.5487262+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 8224,
+        "source": "VSS",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "The VSS service is shutting down due to idle timeout. ",
+        "time_created": "2026-03-30T12:36:44.9053849+05:30",
+        "raw_payload": "{\"Id\": 8224, \"ProviderName\": \"VSS\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"The VSS service is shutting down due to idle timeout. \", \"TimeCreated\": \"2026-03-30T12:36:44.9053849+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "VSS",
+            "original_payload": {
+                "Id": 8224,
+                "ProviderName": "VSS",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "The VSS service is shutting down due to idle timeout. ",
+                "TimeCreated": "2026-03-30T12:36:44.9053849+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T07:00:15Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T12:30:15.7259184+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T07:00:15Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T12:30:15.7259184+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T07:00:15Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T12:30:15.7259184+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T12:29:45.4378993+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T12:29:45.4378993+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T12:29:45.4378993+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2562,
+        "source": "Microsoft-Windows-AppXDeploymentServer/Operational",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "No Description",
+        "time_created": "2026-03-30T12:29:21.8154586+05:30",
+        "raw_payload": "{\"Id\": 2562, \"ProviderName\": \"Microsoft-Windows-AppXDeploymentServer/Operational\", \"LevelDisplayName\": null, \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": null, \"TimeCreated\": \"2026-03-30T12:29:21.8154586+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-AppXDeploymentServer/Operational",
+            "original_payload": {
+                "Id": 2562,
+                "ProviderName": "Microsoft-Windows-AppXDeploymentServer/Operational",
+                "LevelDisplayName": null,
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": null,
+                "TimeCreated": "2026-03-30T12:29:21.8154586+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T06:59:17Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T12:29:17.4070429+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T06:59:17Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T12:29:17.4070429+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T06:59:17Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T12:29:17.4070429+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 15,
+        "source": "SecurityCenter",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+        "time_created": "2026-03-30T12:28:51.2780685+05:30",
+        "raw_payload": "{\"Id\": 15, \"ProviderName\": \"SecurityCenter\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.\", \"TimeCreated\": \"2026-03-30T12:28:51.2780685+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "SecurityCenter",
+            "original_payload": {
+                "Id": 15,
+                "ProviderName": "SecurityCenter",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+                "TimeCreated": "2026-03-30T12:28:51.2780685+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 15,
+        "source": "SecurityCenter",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+        "time_created": "2026-03-30T12:28:49.2607326+05:30",
+        "raw_payload": "{\"Id\": 15, \"ProviderName\": \"SecurityCenter\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.\", \"TimeCreated\": \"2026-03-30T12:28:49.2607326+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "SecurityCenter",
+            "original_payload": {
+                "Id": 15,
+                "ProviderName": "SecurityCenter",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Updated Windows Defender status successfully to SECURITY_PRODUCT_STATE_ON.",
+                "TimeCreated": "2026-03-30T12:28:49.2607326+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T12:28:47.0329404+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T12:28:47.0329404+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T12:28:47.0329404+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T06:05:22Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T11:35:22.4045881+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T06:05:22Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T11:35:22.4045881+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T06:05:22Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T11:35:22.4045881+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T11:34:52.1558598+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T11:34:52.1558598+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T11:34:52.1558598+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:59:35Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T11:29:35.1120211+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T05:59:35Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T11:29:35.1120211+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:59:35Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T11:29:35.1120211+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T11:29:04.8510973+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T11:29:04.8510973+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T11:29:04.8510973+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:20:07Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T10:50:07.7284627+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T05:20:07Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T10:50:07.7284627+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:20:07Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T10:50:07.7284627+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T10:49:37.4679883+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T10:49:37.4679883+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T10:49:37.4679883+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:13:27Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T10:43:27.2930807+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T05:13:27Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T10:43:27.2930807+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:13:27Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T10:43:27.2930807+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T10:42:56.9579837+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T10:42:56.9579837+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T10:42:56.9579837+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16384,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:09:35Z. Reason: RulesEngine.",
+        "time_created": "2026-03-30T10:39:35.6755579+05:30",
+        "raw_payload": "{\"Id\": 16384, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Successfully scheduled Software Protection service for re-start at 2126-03-06T05:09:35Z. Reason: RulesEngine.\", \"TimeCreated\": \"2026-03-30T10:39:35.6755579+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16384,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Successfully scheduled Software Protection service for re-start at 2126-03-06T05:09:35Z. Reason: RulesEngine.",
+                "TimeCreated": "2026-03-30T10:39:35.6755579+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 16394,
+        "source": "Microsoft-Windows-Security-SPP",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Offline downlevel migration succeeded.",
+        "time_created": "2026-03-30T10:39:05.3218679+05:30",
+        "raw_payload": "{\"Id\": 16394, \"ProviderName\": \"Microsoft-Windows-Security-SPP\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Offline downlevel migration succeeded.\", \"TimeCreated\": \"2026-03-30T10:39:05.3218679+05:30\"}",
+        "raw_data": {
+            "category": "Application",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Security-SPP",
+            "original_payload": {
+                "Id": 16394,
+                "ProviderName": "Microsoft-Windows-Security-SPP",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Offline downlevel migration succeeded.",
+                "TimeCreated": "2026-03-30T10:39:05.3218679+05:30"
+            }
+        }
+    }
+]

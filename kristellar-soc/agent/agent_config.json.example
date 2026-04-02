@@ -1,0 +1,5 @@
+{
+  "server_url": "http://YOUR_SERVER_IP:8000",
+  "interval_seconds": 2,
+  "max_events_per_log": 50
+}

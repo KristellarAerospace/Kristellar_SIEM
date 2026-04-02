@@ -1,0 +1,45 @@
+[
+  {
+    "id": "SATYANARAYAN",
+    "name": "SATYANARAYAN",
+    "ip_address": "172.30.3.212",
+    "group": "KRISTELLAR",
+    "operating_system": "Windows 10",
+    "cluster_node": "SATYANARAYAN",
+    "version": "10 (10.0.26200)",
+    "status": "disconnected",
+    "os_version": "10.0.26200",
+    "last_connected": "2026-04-02T07:24:59.333121+00:00",
+    "first_seen": "2026-04-02T07:24:59.333121+00:00"
+  },
+  {
+    "id": "PRIYAM",
+    "name": "PRIYAM",
+    "ip_address": "172.30.3.101",
+    "group": "KRISTELLAR",
+    "operating_system": "Windows 11",
+    "cluster_node": "PRIYAM",
+    "version": "11 (10.0.26200)",
+    "status": "active",
+    "os_version": "10.0.26200",
+    "last_connected": "2026-04-02T07:27:29.525029Z",
+    "first_seen": "2026-04-02T07:24:55.171851Z",
+    "agent_version": "2.0.0",
+    "serial_number": null
+  },
+  {
+    "id": "PRAJYOTI",
+    "name": "PRAJYOTI",
+    "ip_address": "172.30.3.176",
+    "group": "KRISTELLAR",
+    "operating_system": "Windows 11",
+    "cluster_node": "PRAJYOTI",
+    "version": "11 (10.0.26200)",
+    "status": "disconnected",
+    "os_version": "10.0.26200",
+    "last_connected": "2026-04-02T07:07:48.654063Z",
+    "first_seen": null,
+    "agent_version": "2.0.0",
+    "serial_number": null
+  }
+]

@@ -1,0 +1,1635 @@
+[
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-04-02T12:39:50.6267085+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-04-02T12:39:50.6267085+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-04-02T12:39:50.6267085+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-04-02T12:32:08.2311871+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-04-02T12:32:08.2311871+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-04-02T12:32:08.2311871+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.128.0\r\n \tAntispyware security intelligence version: 1.447.128.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.128.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 5\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-04-01T21:44:21Z\r\n \tAntispyware security intelligence creation time: 2026-04-01T21:44:21Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-04-02T12:25:41.6762012+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.128.0\\r\\n \\tAntispyware security intelligence version: 1.447.128.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.128.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 5\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-04-01T21:44:21Z\\r\\n \\tAntispyware security intelligence creation time: 2026-04-01T21:44:21Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-04-02T12:25:41.6762012+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.128.0\r\n \tAntispyware security intelligence version: 1.447.128.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.128.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 5\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-04-01T21:44:21Z\r\n \tAntispyware security intelligence creation time: 2026-04-01T21:44:21Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-04-02T12:25:41.6762012+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.128.0\r\n",
+        "time_created": "2026-04-02T12:25:41.6740074+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.128.0\\r\\n\", \"TimeCreated\": \"2026-04-02T12:25:41.6740074+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.128.0\r\n",
+                "TimeCreated": "2026-04-02T12:25:41.6740074+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1002,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Warning",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus scan has been stopped before completion.\r\n \tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days",
+        "time_created": "2026-04-02T12:24:22.4363567+05:30",
+        "raw_payload": "{\"Id\": 1002, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Warning\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus scan has been stopped before completion.\\r\\n \\tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\\r\\n \\tScan Type: Antimalware\\r\\n \\tScan Parameters: Quick Scan\\r\\n  \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days\", \"TimeCreated\": \"2026-04-02T12:24:22.4363567+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1002,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Warning",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus scan has been stopped before completion.\r\n \tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days",
+                "TimeCreated": "2026-04-02T12:24:22.4363567+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1000,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus scan has started.\r\n \tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n \tScan Resources: \r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tScan Trigger: Scheduled maintenance\r\n \tScan Only If Idle: Enabled\r\n \tLow CPU Priority for Scans: Disabled\r\n \tThread Priority: 7",
+        "time_created": "2026-04-02T12:24:22.4332507+05:30",
+        "raw_payload": "{\"Id\": 1000, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus scan has started.\\r\\n \\tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\\r\\n \\tScan Type: Antimalware\\r\\n \\tScan Parameters: Quick Scan\\r\\n \\tScan Resources: \\r\\n  \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tScan Trigger: Scheduled maintenance\\r\\n \\tScan Only If Idle: Enabled\\r\\n \\tLow CPU Priority for Scans: Disabled\\r\\n \\tThread Priority: 7\", \"TimeCreated\": \"2026-04-02T12:24:22.4332507+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1000,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus scan has started.\r\n \tScan ID: {EDC8ED32-AA6E-435D-BFDF-D3F32FF1CAFE}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n \tScan Resources: \r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tScan Trigger: Scheduled maintenance\r\n \tScan Only If Idle: Enabled\r\n \tLow CPU Priority for Scans: Disabled\r\n \tThread Priority: 7",
+                "TimeCreated": "2026-04-02T12:24:22.4332507+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-04-02T12:03:46.0975366+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-04-02T12:03:46.0975366+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-04-02T12:03:46.0975366+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-04-02T11:52:46.8258087+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-04-02T11:52:46.8258087+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-04-02T11:52:46.8258087+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-04-02T11:43:33.0315828+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-04-02T11:43:33.0315828+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-04-02T11:43:33.0315828+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\78 = 0x2\r\n \tNew value: ",
+        "time_created": "2026-04-02T11:43:24.1826785+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Features\\\\Controls\\\\78 = 0x2\\r\\n \\tNew value: \", \"TimeCreated\": \"2026-04-02T11:43:24.1826785+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\78 = 0x2\r\n \tNew value: ",
+                "TimeCreated": "2026-04-02T11:43:24.1826785+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\83 = 0x1\r\n \tNew value: ",
+        "time_created": "2026-04-02T11:43:24.1826705+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Features\\\\Controls\\\\83 = 0x1\\r\\n \\tNew value: \", \"TimeCreated\": \"2026-04-02T11:43:24.1826705+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\83 = 0x1\r\n \tNew value: ",
+                "TimeCreated": "2026-04-02T11:43:24.1826705+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: \r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\220 = 0x1",
+        "time_created": "2026-04-02T11:43:24.1826666+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: \\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Features\\\\Controls\\\\220 = 0x1\", \"TimeCreated\": \"2026-04-02T11:43:24.1826666+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: \r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\220 = 0x1",
+                "TimeCreated": "2026-04-02T11:43:24.1826666+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: \r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\211 = 0x1",
+        "time_created": "2026-04-02T11:43:24.1826623+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: \\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Features\\\\Controls\\\\211 = 0x1\", \"TimeCreated\": \"2026-04-02T11:43:24.1826623+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: \r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\Controls\\211 = 0x1",
+                "TimeCreated": "2026-04-02T11:43:24.1826623+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x80240022\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x0",
+        "time_created": "2026-04-02T11:43:24.1804560+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Diagnostics\\\\LastSignatureUpdateResult = 0x80240022\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Diagnostics\\\\LastSignatureUpdateResult = 0x0\", \"TimeCreated\": \"2026-04-02T11:43:24.1804560+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x80240022\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x0",
+                "TimeCreated": "2026-04-02T11:43:24.1804560+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\CoreService\\WdConfigHash = 0x8C95D6C4\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\CoreService\\WdConfigHash = 0x818E1FB7",
+        "time_created": "2026-04-02T11:43:24.1794402+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\CoreService\\\\WdConfigHash = 0x8C95D6C4\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\CoreService\\\\WdConfigHash = 0x818E1FB7\", \"TimeCreated\": \"2026-04-02T11:43:24.1794402+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\CoreService\\WdConfigHash = 0x8C95D6C4\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\CoreService\\WdConfigHash = 0x818E1FB7",
+                "TimeCreated": "2026-04-02T11:43:24.1794402+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2000,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus security intelligence version updated.\r\n \tCurrent security intelligence Version: 1.447.128.0\r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tSecurity intelligence Type: AntiSpyware\r\n \tUpdate Type: Delta\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: 1.1.26020.3\r\n \tPrevious Engine Version: 1.1.26020.3",
+        "time_created": "2026-04-02T11:43:23.7348496+05:30",
+        "raw_payload": "{\"Id\": 2000, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus security intelligence version updated.\\r\\n \\tCurrent security intelligence Version: 1.447.128.0\\r\\n \\tPrevious security intelligence Version: 1.447.97.0\\r\\n \\tSecurity intelligence Type: AntiSpyware\\r\\n \\tUpdate Type: Delta\\r\\n \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tCurrent Engine Version: 1.1.26020.3\\r\\n \\tPrevious Engine Version: 1.1.26020.3\", \"TimeCreated\": \"2026-04-02T11:43:23.7348496+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 2000,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus security intelligence version updated.\r\n \tCurrent security intelligence Version: 1.447.128.0\r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tSecurity intelligence Type: AntiSpyware\r\n \tUpdate Type: Delta\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: 1.1.26020.3\r\n \tPrevious Engine Version: 1.1.26020.3",
+                "TimeCreated": "2026-04-02T11:43:23.7348496+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2000,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus security intelligence version updated.\r\n \tCurrent security intelligence Version: 1.447.128.0\r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Delta\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: 1.1.26020.3\r\n \tPrevious Engine Version: 1.1.26020.3",
+        "time_created": "2026-04-02T11:43:23.7340680+05:30",
+        "raw_payload": "{\"Id\": 2000, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus security intelligence version updated.\\r\\n \\tCurrent security intelligence Version: 1.447.128.0\\r\\n \\tPrevious security intelligence Version: 1.447.97.0\\r\\n \\tSecurity intelligence Type: AntiVirus\\r\\n \\tUpdate Type: Delta\\r\\n \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tCurrent Engine Version: 1.1.26020.3\\r\\n \\tPrevious Engine Version: 1.1.26020.3\", \"TimeCreated\": \"2026-04-02T11:43:23.7340680+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 2000,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus security intelligence version updated.\r\n \tCurrent security intelligence Version: 1.447.128.0\r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Delta\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: 1.1.26020.3\r\n \tPrevious Engine Version: 1.1.26020.3",
+                "TimeCreated": "2026-04-02T11:43:23.7340680+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.97.0\r\n \tAntispyware security intelligence version: 1.447.97.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.97.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 2\r\n \tAntispyware security intelligence age: 2\r\n \tLast quick scan age: 5\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-30T19:51:42Z\r\n \tAntispyware security intelligence creation time: 2026-03-30T19:51:43Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-04-02T10:14:49.4389621+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.97.0\\r\\n \\tAntispyware security intelligence version: 1.447.97.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.97.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 2\\r\\n \\tAntispyware security intelligence age: 2\\r\\n \\tLast quick scan age: 5\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-30T19:51:42Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-30T19:51:43Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-04-02T10:14:49.4389621+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.97.0\r\n \tAntispyware security intelligence version: 1.447.97.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.97.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 2\r\n \tAntispyware security intelligence age: 2\r\n \tLast quick scan age: 5\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-30T19:51:42Z\r\n \tAntispyware security intelligence creation time: 2026-03-30T19:51:43Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-04-02T10:14:49.4389621+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.97.0\r\n",
+        "time_created": "2026-04-02T10:14:49.4360831+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.97.0\\r\\n\", \"TimeCreated\": \"2026-04-02T10:14:49.4360831+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.97.0\r\n",
+                "TimeCreated": "2026-04-02T10:14:49.4360831+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-04-02T10:08:30.2209393+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-04-02T10:08:30.2209393+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-04-02T10:08:30.2209393+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\SpyNet\\LastMAPSFailureTimeString = 2026-02-25T04:04:25Z\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\SpyNet\\LastMAPSFailureTimeString = 2026-04-02T04:37:55Z",
+        "time_created": "2026-04-02T10:07:56.2672414+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\SpyNet\\\\LastMAPSFailureTimeString = 2026-02-25T04:04:25Z\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\SpyNet\\\\LastMAPSFailureTimeString = 2026-04-02T04:37:55Z\", \"TimeCreated\": \"2026-04-02T10:07:56.2672414+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\SpyNet\\LastMAPSFailureTimeString = 2026-02-25T04:04:25Z\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\SpyNet\\LastMAPSFailureTimeString = 2026-04-02T04:37:55Z",
+                "TimeCreated": "2026-04-02T10:07:56.2672414+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x80240022",
+        "time_created": "2026-04-02T10:07:54.2731946+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Diagnostics\\\\LastSignatureUpdateResult = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\Diagnostics\\\\LastSignatureUpdateResult = 0x80240022\", \"TimeCreated\": \"2026-04-02T10:07:54.2731946+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Diagnostics\\LastSignatureUpdateResult = 0x80240022",
+                "TimeCreated": "2026-04-02T10:07:54.2731946+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2001,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Error",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\r\n \tNew security intelligence Version: \r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tUpdate Source: Microsoft Update Server\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Full\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: \r\n \tPrevious Engine Version: 1.1.26020.3\r\n \tError code: 0x80240022\r\n \tError description: The program can't check for definition updates. ",
+        "time_created": "2026-04-02T09:56:50.1554529+05:30",
+        "raw_payload": "{\"Id\": 2001, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Error\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\\r\\n \\tNew security intelligence Version: \\r\\n \\tPrevious security intelligence Version: 1.447.97.0\\r\\n \\tUpdate Source: Microsoft Update Server\\r\\n \\tSecurity intelligence Type: AntiVirus\\r\\n \\tUpdate Type: Full\\r\\n \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tCurrent Engine Version: \\r\\n \\tPrevious Engine Version: 1.1.26020.3\\r\\n \\tError code: 0x80240022\\r\\n \\tError description: The program can't check for definition updates. \", \"TimeCreated\": \"2026-04-02T09:56:50.1554529+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 2001,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Error",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\r\n \tNew security intelligence Version: \r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tUpdate Source: Microsoft Update Server\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Full\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: \r\n \tPrevious Engine Version: 1.1.26020.3\r\n \tError code: 0x80240022\r\n \tError description: The program can't check for definition updates. ",
+                "TimeCreated": "2026-04-02T09:56:50.1554529+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 2001,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Error",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\r\n \tNew security intelligence Version: \r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tUpdate Source: Microsoft Update Server\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Full\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: \r\n \tPrevious Engine Version: 1.1.26020.3\r\n \tError code: 0x80240022\r\n \tError description: The program can't check for definition updates. ",
+        "time_created": "2026-04-02T09:56:50.1522016+05:30",
+        "raw_payload": "{\"Id\": 2001, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Error\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\\r\\n \\tNew security intelligence Version: \\r\\n \\tPrevious security intelligence Version: 1.447.97.0\\r\\n \\tUpdate Source: Microsoft Update Server\\r\\n \\tSecurity intelligence Type: AntiVirus\\r\\n \\tUpdate Type: Full\\r\\n \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tCurrent Engine Version: \\r\\n \\tPrevious Engine Version: 1.1.26020.3\\r\\n \\tError code: 0x80240022\\r\\n \\tError description: The program can't check for definition updates. \", \"TimeCreated\": \"2026-04-02T09:56:50.1522016+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 2001,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Error",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus has encountered an error trying to update security intelligence.\r\n \tNew security intelligence Version: \r\n \tPrevious security intelligence Version: 1.447.97.0\r\n \tUpdate Source: Microsoft Update Server\r\n \tSecurity intelligence Type: AntiVirus\r\n \tUpdate Type: Full\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n \tCurrent Engine Version: \r\n \tPrevious Engine Version: 1.1.26020.3\r\n \tError code: 0x80240022\r\n \tError description: The program can't check for definition updates. ",
+                "TimeCreated": "2026-04-02T09:56:50.1522016+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-31T18:32:41.8956981+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-31T18:32:41.8956981+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-31T18:32:41.8956981+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-31T17:50:15.7672235+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-31T17:50:15.7672235+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-31T17:50:15.7672235+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-31T17:45:43.0387614+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-31T17:45:43.0387614+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-31T17:45:43.0387614+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-31T17:32:05.4513052+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-31T17:32:05.4513052+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-31T17:32:05.4513052+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-31T17:10:42.7183742+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-31T17:10:42.7183742+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-31T17:10:42.7183742+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T18:14:46.2041988+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T18:14:46.2041988+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T18:14:46.2041988+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T17:45:45.9804905+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T17:45:45.9804905+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T17:45:45.9804905+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T17:45:45.9778938+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T17:45:45.9778938+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T17:45:45.9778938+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T17:31:09.0874429+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T17:31:09.0874429+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T17:31:09.0874429+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T17:31:09.0874429+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T17:31:09.0874429+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T17:31:09.0874429+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T17:07:10.9888797+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T17:07:10.9888797+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T17:07:10.9888797+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T17:07:10.9888797+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T17:07:10.9888797+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T17:07:10.9888797+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T17:01:51.1956823+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T17:01:51.1956823+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T17:01:51.1956823+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T17:01:51.1956823+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T17:01:51.1956823+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T17:01:51.1956823+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T16:44:03.0527765+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T16:44:03.0527765+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T16:44:03.0527765+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T16:44:03.0527765+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T16:44:03.0527765+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T16:44:03.0527765+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T16:44:03.0501598+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T16:44:03.0501598+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T16:44:03.0501598+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T16:44:03.0501598+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T16:44:03.0501598+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T16:44:03.0501598+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T16:20:44.1831499+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T16:20:44.1831499+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T16:20:44.1831499+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T16:20:44.1831499+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T16:20:44.1831499+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T16:20:44.1831499+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T15:30:27.7561034+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T15:30:27.7561034+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T15:30:27.7561034+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T15:30:27.7561034+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T15:30:27.7561034+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T15:30:27.7561034+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T15:25:31.6131944+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T15:25:31.6131944+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T15:25:31.6131944+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T15:25:31.6131944+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T15:25:31.6131944+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T15:25:31.6131944+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T15:25:31.6105002+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T15:25:31.6105002+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T15:25:31.6105002+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T15:25:31.6105002+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T15:25:31.6105002+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T15:25:31.6105002+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.20.10.4",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T14:25:31.6097618+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T14:25:31.6097618+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.20.10.4",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T14:25:31.6097618+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T14:25:31.6097618+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T14:25:31.6097618+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T14:25:31.6097618+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T14:25:31.5956581+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T14:25:31.5956581+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T14:25:31.5956581+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T14:20:26.6530243+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T14:20:26.6530243+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T14:20:26.6530243+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T14:01:25.2327744+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T14:01:25.2327744+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T14:01:25.2327744+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T12:43:27.5956840+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T12:43:27.5956840+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T12:43:27.5956840+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T12:31:13.9683462+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T12:31:13.9683462+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T12:31:13.9683462+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T12:31:13.9660418+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T12:31:13.9660418+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T12:31:13.9660418+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1013,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus has removed history of malware and other potentially unwanted software.\r\n \tTime: 2026-03-15T06:58:47Z\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n",
+        "time_created": "2026-03-30T12:28:47.3672072+05:30",
+        "raw_payload": "{\"Id\": 1013, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus has removed history of malware and other potentially unwanted software.\\r\\n \\tTime: 2026-03-15T06:58:47Z\\r\\n \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n\", \"TimeCreated\": \"2026-03-30T12:28:47.3672072+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1013,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus has removed history of malware and other potentially unwanted software.\r\n \tTime: 2026-03-15T06:58:47Z\r\n \tUser: NT AUTHORITY\\SYSTEM\r\n",
+                "TimeCreated": "2026-03-30T12:28:47.3672072+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1002,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Warning",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus scan has been stopped before completion.\r\n \tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days",
+        "time_created": "2026-03-30T12:28:47.2647407+05:30",
+        "raw_payload": "{\"Id\": 1002, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Warning\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus scan has been stopped before completion.\\r\\n \\tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\\r\\n \\tScan Type: Antimalware\\r\\n \\tScan Parameters: Quick Scan\\r\\n  \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days\", \"TimeCreated\": \"2026-03-30T12:28:47.2647407+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1002,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Warning",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus scan has been stopped before completion.\r\n \tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tStop Reason: Scheduled scan was skipped because the last successful scan was within the last 7 days",
+                "TimeCreated": "2026-03-30T12:28:47.2647407+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1000,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus scan has started.\r\n \tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n \tScan Resources: \r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tScan Trigger: Scheduled maintenance\r\n \tScan Only If Idle: Enabled\r\n \tLow CPU Priority for Scans: Disabled\r\n \tThread Priority: 7",
+        "time_created": "2026-03-30T12:28:47.2449639+05:30",
+        "raw_payload": "{\"Id\": 1000, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus scan has started.\\r\\n \\tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\\r\\n \\tScan Type: Antimalware\\r\\n \\tScan Parameters: Quick Scan\\r\\n \\tScan Resources: \\r\\n  \\tUser: NT AUTHORITY\\\\SYSTEM\\r\\n \\tScan Trigger: Scheduled maintenance\\r\\n \\tScan Only If Idle: Enabled\\r\\n \\tLow CPU Priority for Scans: Disabled\\r\\n \\tThread Priority: 7\", \"TimeCreated\": \"2026-03-30T12:28:47.2449639+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1000,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus scan has started.\r\n \tScan ID: {11A5C8B3-3161-4D41-9624-EA5AF41C6CAD}\r\n \tScan Type: Antimalware\r\n \tScan Parameters: Quick Scan\r\n \tScan Resources: \r\n  \tUser: NT AUTHORITY\\SYSTEM\r\n \tScan Trigger: Scheduled maintenance\r\n \tScan Only If Idle: Enabled\r\n \tLow CPU Priority for Scans: Disabled\r\n \tThread Priority: 7",
+                "TimeCreated": "2026-03-30T12:28:47.2449639+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T11:31:13.9607142+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T11:31:13.9607142+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T11:31:13.9607142+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T11:31:13.9588346+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T11:31:13.9588346+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T11:31:13.9588346+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T10:49:45.8332057+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T10:49:45.8332057+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T10:49:45.8332057+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T10:43:00.3592915+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T10:43:00.3592915+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T10:43:00.3592915+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1151,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+        "time_created": "2026-03-30T10:29:41.8298651+05:30",
+        "raw_payload": "{\"Id\": 1151, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client health report (time in UTC):\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tNetwork Realtime Inspection engine version: 1.1.26020.3\\r\\n \\tAntivirus security intelligence version: 1.447.81.0\\r\\n \\tAntispyware security intelligence version: 1.447.81.0\\r\\n \\tNetwork Realtime Inspection security intelligence version: 1.447.81.0\\r\\n \\tRTP state: Enabled\\r\\n \\tOA state: Enabled\\r\\n \\tIOAV state: Enabled\\r\\n \\tBM state: Enabled\\r\\n \\tAntivirus security intelligence age: 0\\r\\n \\tAntispyware security intelligence age: 0\\r\\n \\tLast quick scan age: 2\\r\\n \\tLast full scan age: 4294967295\\r\\n \\tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\\r\\n \\tLast quick scan start time: 2026-03-28T04:34:08Z\\r\\n \\tLast quick scan end time: 2026-03-28T04:37:25Z\\r\\n \\tLast quick scan source: 2\\r\\n \\tLast full scan start time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan end time: 1601-01-01T00:00:00Z\\r\\n \\tLast full scan source: 0\\r\\n \\tProduct status: 0x00080000\\r\\n\", \"TimeCreated\": \"2026-03-30T10:29:41.8298651+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1151,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client health report (time in UTC):\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tNetwork Realtime Inspection engine version: 1.1.26020.3\r\n \tAntivirus security intelligence version: 1.447.81.0\r\n \tAntispyware security intelligence version: 1.447.81.0\r\n \tNetwork Realtime Inspection security intelligence version: 1.447.81.0\r\n \tRTP state: Enabled\r\n \tOA state: Enabled\r\n \tIOAV state: Enabled\r\n \tBM state: Enabled\r\n \tAntivirus security intelligence age: 0\r\n \tAntispyware security intelligence age: 0\r\n \tLast quick scan age: 2\r\n \tLast full scan age: 4294967295\r\n \tAntivirus security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tAntispyware security intelligence creation time: 2026-03-29T22:07:58Z\r\n \tLast quick scan start time: 2026-03-28T04:34:08Z\r\n \tLast quick scan end time: 2026-03-28T04:37:25Z\r\n \tLast quick scan source: 2\r\n \tLast full scan start time: 1601-01-01T00:00:00Z\r\n \tLast full scan end time: 1601-01-01T00:00:00Z\r\n \tLast full scan source: 0\r\n \tProduct status: 0x00080000\r\n",
+                "TimeCreated": "2026-03-30T10:29:41.8298651+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 1150,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+        "time_created": "2026-03-30T10:29:41.8156960+05:30",
+        "raw_payload": "{\"Id\": 1150, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Endpoint Protection client is up and running in a healthy state.\\r\\n \\tPlatform version: 4.18.26020.6\\r\\n \\tEngine version: 1.1.26020.3\\r\\n \\tSecurity intelligence version: 1.447.81.0\\r\\n\", \"TimeCreated\": \"2026-03-30T10:29:41.8156960+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 1150,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Endpoint Protection client is up and running in a healthy state.\r\n \tPlatform version: 4.18.26020.6\r\n \tEngine version: 1.1.26020.3\r\n \tSecurity intelligence version: 1.447.81.0\r\n",
+                "TimeCreated": "2026-03-30T10:29:41.8156960+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T10:26:24.0923391+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T10:26:24.0923391+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T10:26:24.0923391+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T10:17:12.5196389+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T10:17:12.5196389+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T10:17:12.5196389+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+        "time_created": "2026-03-30T10:07:21.7165452+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\", \"TimeCreated\": \"2026-03-30T10:07:21.7165452+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0",
+                "TimeCreated": "2026-03-30T10:07:21.7165452+05:30"
+            }
+        }
+    },
+    {
+        "event_id": 5007,
+        "source": "Microsoft-Windows-Windows Defender",
+        "level": "Information",
+        "computer": "Satyanarayan.kristellar.com",
+        "ip_address": "172.30.3.212",
+        "message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+        "time_created": "2026-03-30T09:38:05.0588655+05:30",
+        "raw_payload": "{\"Id\": 5007, \"ProviderName\": \"Microsoft-Windows-Windows Defender\", \"LevelDisplayName\": \"Information\", \"MachineName\": \"Satyanarayan.kristellar.com\", \"Message\": \"Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\\r\\n \\tOld value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x0\\r\\n \\tNew value: HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows Defender\\\\UX Configuration\\\\ToastOrSsoTrigger = 0x1\", \"TimeCreated\": \"2026-03-30T09:38:05.0588655+05:30\"}",
+        "raw_data": {
+            "category": "Operational",
+            "ip_address": "172.30.3.212",
+            "provider": "Microsoft-Windows-Windows Defender",
+            "original_payload": {
+                "Id": 5007,
+                "ProviderName": "Microsoft-Windows-Windows Defender",
+                "LevelDisplayName": "Information",
+                "MachineName": "Satyanarayan.kristellar.com",
+                "Message": "Microsoft Defender Antivirus Configuration has changed. If this is an unexpected event you should review the settings as this may be the result of malware.\r\n \tOld value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x0\r\n \tNew value: HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\UX Configuration\\ToastOrSsoTrigger = 0x1",
+                "TimeCreated": "2026-03-30T09:38:05.0588655+05:30"
+            }
+        }
+    }
+]

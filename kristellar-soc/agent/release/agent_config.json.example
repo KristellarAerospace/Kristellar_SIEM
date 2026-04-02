@@ -1,0 +1,11 @@
+﻿{
+  "server_url": "http://YOUR_SERVER_IP:8000",
+  "interval_seconds": 2,
+  "max_events_per_log": 50,
+
+  "collect_browser_history": false,
+  "browser_history_path": "/api/v1/logs/browser_history/ingest",
+  "max_history_events_per_cycle": 100,
+  "history_lookback_hours": 24,
+  "browsers": ["edge", "chrome", "firefox"]
+}

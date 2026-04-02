@@ -1,0 +1,101 @@
+/* AlertDetailsPage.css */
+:root {
+  --bg-main: #f5f5f5;
+  --card-bg: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+  --border-color: #e0e0e0;
+  --green: #10b981;
+  --red: #ef4444;
+  --orange: #f59e0b;
+  --blue: #0284c7;
+}
+
+.details-wrapper {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+  color: var(--text-main);
+  font-family: Arial, sans-serif;
+  padding-bottom: 3rem;
+}
+
+.details-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 30px;
+}
+
+.details-header h1 { margin: 0 0 5px 0; font-size: 2.2rem; }
+
+.header-actions { display: flex; gap: 10px; }
+
+/* Dashboard Grid */
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.details-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.full-width { grid-column: span 2; }
+
+.details-card h3 { margin-top: 0; border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 20px; }
+
+/* Risk Score Visual */
+.risk-score-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.risk-circle {
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  border: 8px solid var(--border-color);
+}
+.risk-circle.critical { border-color: var(--red); color: var(--red); }
+.risk-circle.high { border-color: var(--orange); color: var(--orange); }
+
+.risk-number { font-size: 3rem; font-weight: bold; line-height: 1; }
+.risk-total { font-size: 1rem; color: var(--text-muted); }
+
+.status-info p { margin: 10px 0; font-size: 1rem; }
+
+/* Lists */
+.info-list { list-style: none; padding: 0; margin: 0; }
+.info-list li { padding: 10px 0; border-bottom: 1px dashed var(--border-color); font-size: 0.95rem; }
+.info-list li:last-child { border-bottom: none; }
+
+.code-font { font-family: monospace; background: var(--bg-main); padding: 2px 6px; border-radius: 4px; font-size: 0.9rem;}
+
+/* Remediation Playbook */
+.remediation-card { background-color: #f8fafc; border-left: 4px solid var(--blue); }
+.remediation-list { padding-left: 20px; margin: 0; }
+.remediation-list li { margin-bottom: 15px; font-size: 1rem; }
+.remediation-list label { display: flex; align-items: flex-start; cursor: pointer; }
+.remedy-checkbox { margin-top: 4px; margin-right: 12px; transform: scale(1.2); cursor: pointer; }
+
+/* Buttons */
+.btn-back { background: transparent; border: 1px solid var(--border-color); padding: 8px 15px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+.btn-back:hover { background: var(--bg-main); }
+.btn-primary { background: var(--blue); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+.btn-secondary { background: var(--orange); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+.btn-danger { background: var(--red); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+
+.text-orange { color: var(--orange); font-weight: bold;}
